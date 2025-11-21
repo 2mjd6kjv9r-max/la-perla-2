@@ -1,0 +1,381 @@
+/* Ümumi */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    background: #edd3aa;
+    color: #4b2b19;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* INTRO – QARA EKRAN */
+.intro-section {
+    position: fixed;
+    inset: 0;
+    background: #000;
+    color: #fcefb4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    opacity: 1;
+    pointer-events: all;
+    transition: opacity 0.6s ease;
+}
+
+.intro-section.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+
+.intro-inner {
+    text-align: center;
+}
+
+.intro-logo {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 16px;
+}
+
+.intro-title {
+    margin: 0;
+    font-family: "Georgia", "Times New Roman", serif;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    font-size: 20px;
+}
+
+.intro-subtitle {
+    margin-top: 10px;
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+}
+
+/* HEADER */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: #111;
+    color: #fcefb4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* Hamburger */
+.category-toggle {
+    width: 28px;
+    height: 22px;
+    padding: 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.category-toggle span {
+    display: block;
+    height: 2px;
+    width: 20px;
+    background: #fcefb4;
+    border-radius: 999px;
+    transition: transform 0.3s ease;
+}
+
+/* Animate hamburger when sidebar open */
+.side-menu.open ~ .site-header .category-toggle span:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+.side-menu.open ~ .site-header .category-toggle span:nth-child(2) {
+    opacity: 0;
+}
+.side-menu.open ~ .site-header .category-toggle span:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Loqo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fcefb4;
+    font-family: "Georgia", "Times New Roman", serif;
+    letter-spacing: 0.2em;
+    font-size: 14px;
+    text-transform: uppercase;
+}
+
+.logo-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.main-nav {
+    display: flex;
+    gap: 24px;
+    text-transform: uppercase;
+    letter-spacing: 0.13em;
+    font-size: 12px;
+}
+
+.main-nav a {
+    color: #fcefb4;
+    position: relative;
+}
+
+.main-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 1px;
+    background: #fcefb4;
+    transition: width 0.2s ease;
+}
+
+.main-nav a:hover::after {
+    width: 100%;
+}
+
+/* SIDE MENU */
+.side-menu {
+    position: fixed;
+    inset: 0 auto 0 0;
+    width: 270px;
+    max-width: 80vw;
+    background: #111;
+    color: #fcefb4;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+    z-index: 60;
+    padding: 24px 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.side-menu.open {
+    transform: translateX(0);
+}
+
+.side-menu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.side-menu-title {
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    font-size: 12px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid #fcefb4;
+}
+
+.side-menu-close {
+    background: transparent;
+    border: none;
+    color: #fcefb4;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.category-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 15px;
+    letter-spacing: 0.08em;
+}
+
+.category-list li {
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: color 0.2s ease, transform 0.15s ease;
+}
+
+.category-list li:hover {
+    transform: translateX(4px);
+}
+
+.category-list li.active {
+    color: #ffe76c;
+}
+
+/* Sidebar arxa fon */
+.side-menu-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.55);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s ease;
+    z-index: 55;
+}
+
+.side-menu-backdrop.visible {
+    opacity: 1;
+    pointer-events: all;
+}
+
+/* HERO – EMOJI BULUDU */
+.hero-italian {
+    position: relative;
+    min-height: 100vh;
+    padding: 80px 6vw 80px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Emoji buludu */
+.emoji-cloud {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.emoji-item {
+    position: absolute;
+    font-size: 30px;
+    transform: translate(-50%, -50%);
+    opacity: 0.8;
+    user-select: none;
+}
+
+/* Şüar */
+.hero-slogan {
+    text-align: center;
+    z-index: 2;
+    position: relative;
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 28px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* MENYU BLOKU */
+.menu-section {
+    padding: 40px 6vw 80px;
+}
+
+.section-title {
+    font-family: "Georgia", "Times New Roman", serif;
+    font-size: 40px;
+    margin: 0 0 10px;
+}
+
+.section-subtitle {
+    margin: 0 0 24px;
+    font-size: 15px;
+    color: #815433;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px 24px;
+}
+
+.menu-card {
+    background: #fff9f1; /* daha açıq – oxunaqlı krem */
+    border-radius: 18px;
+    padding: 18px 20px 16px;
+    box-shadow: 0 16px 30px rgba(151, 105, 52, 0.18); /* kölgəni bir az yumşaltdım */
+    border: 1px solid rgba(0,0,0,0.05); /* kartı “kağız” kimi göstərən çox nazik sərhəd */
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+
+.menu-name {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.menu-type {
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 0.18em;
+    font-size: 11px;
+    color: #b17949;
+}
+
+.menu-desc {
+    margin: 2px 0 10px;
+    font-size: 14px;
+    color: #7b5233;
+}
+
+.menu-price {
+    margin-top: auto;
+    font-weight: 600;
+    font-size: 16px;
+    color: #c46b21;
+}
+
+/* Utility */
+.hidden {
+    display: none !important;
+}
+
+/* Mobil */
+@media (max-width: 768px) {
+    .site-header {
+        padding: 8px 16px;
+    }
+
+    .main-nav {
+        display: none;
+    }
+
+    .hero-slogan {
+        font-size: 22px;
+        letter-spacing: 0.18em;
+        padding: 0 12px;
+    }
+
+    .emoji-item {
+        font-size: 24px !important;
+    }
+}

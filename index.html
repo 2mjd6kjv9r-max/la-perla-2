@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title>La Perla</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- INTRO – QARA FONDA LOQO -->
+    <section id="intro" class="intro-section">
+        <div class="intro-inner">
+            <img src="la-perla-logo.png" alt="La Perla loqosu" class="intro-logo">
+            <h1 class="intro-title">LA PERLA</h1>
+            <p class="intro-subtitle">A CULINARY VOYAGE</p>
+        </div>
+    </section>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="header-left">
+            <button class="category-toggle" aria-label="Kateqoriya menyusu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a href="#" class="logo">
+                <img src="la-perla-logo.png" alt="La Perla loqosu" class="logo-icon">
+                <span class="logo-text">LA PERLA</span>
+            </a>
+        </div>
+
+        <nav class="main-nav">
+            <a href="#menu-section">Menyu</a>
+            <a href="#branches">Filiallar</a>
+            <a href="#contact">Əlaqə</a>
+            <a href="#location">Lokasiya</a>
+        </nav>
+    </header>
+
+    <!-- SOLDAN AÇILAN KATEQORİYA MENYUSU -->
+    <aside class="side-menu">
+        <div class="side-menu-header">
+            <span class="side-menu-title">Menyu</span>
+            <button class="side-menu-close" aria-label="Bağla">×</button>
+        </div>
+        <ul class="category-list">
+            <li data-action="home" class="active">Ana səhifə</li>
+            <li data-category="pizza">Pizzalar</li>
+            <li data-category="pasta">Pastalar</li>
+            <li data-category="main">Ana yeməklər</li>
+            <li data-category="starter">Qəlyanaltılar</li>
+            <li data-category="soft">Alkoqolsuz içkilər</li>
+            <li data-category="alcohol">Alkoqollu içkilər</li>
+        </ul>
+    </aside>
+    <div class="side-menu-backdrop"></div>
+
+    <!-- ANA SƏHİFƏ – EMOJI FONU + ŞÜAR -->
+    <section id="home" class="hero-italian">
+        <div class="emoji-cloud"></div>
+        <p class="hero-slogan">LA BUONA CUCINA È POESIA.</p>
+    </section>
+
+    <!-- MENYU SEKSİYASI (KATEQORİYA SEÇİLƏNDƏ GÖRÜNÜR) -->
+    <main id="menu-section" class="menu-section hidden">
+        <h1 class="section-title">Menyu</h1>
+        <p class="section-subtitle">Kateqoriya seçin:</p>
+
+        <div class="menu-grid">
+            <!-- Pizzalar -->
+            <article class="menu-card" data-category="pizza">
+                <h2 class="menu-name">Margherita</h2>
+                <p class="menu-type">Pizza</p>
+                <p class="menu-desc">Pomidor sousu, mozzarella, təzə reyhan.</p>
+                <span class="menu-price">14 ₼</span>
+            </article>
+            <article class="menu-card" data-category="pizza">
+                <h2 class="menu-name">Diavola</h2>
+                <p class="menu-type">Pizza</p>
+                <p class="menu-desc">Acılı kolbasa, mozzarella, pomidor sousu.</p>
+                <span class="menu-price">18 ₼</span>
+            </article>
+            <article class="menu-card" data-category="pizza">
+                <h2 class="menu-name">Quattro Formaggi</h2>
+                <p class="menu-type">Pizza</p>
+                <p class="menu-desc">Dörd növ pendikdən ibarət klassik italyan dadı.</p>
+                <span class="menu-price">22 ₼</span>
+            </article>
+            <article class="menu-card" data-category="pizza">
+                <h2 class="menu-name">Prosciutto e Funghi</h2>
+                <p class="menu-type">Pizza</p>
+                <p class="menu-desc">Vetçina, göbələk, mozzarella, pomidor sousu.</p>
+                <span class="menu-price">20 ₼</span>
+            </article>
+
+            <!-- Pastalar -->
+            <article class="menu-card" data-category="pasta">
+                <h2 class="menu-name">Spaghetti Carbonara</h2>
+                <p class="menu-type">Pasta</p>
+                <p class="menu-desc">Pancetta, yumurta sousu və pecorino pendiri.</p>
+                <span class="menu-price">19 ₼</span>
+            </article>
+            <article class="menu-card" data-category="pasta">
+                <h2 class="menu-name">Tagliatelle Bolognese</h2>
+                <p class="menu-type">Pasta</p>
+                <p class="menu-desc">Ənənəvi mal ətindən bolognese sousu.</p>
+                <span class="menu-price">21 ₼</span>
+            </article>
+            <article class="menu-card" data-category="pasta">
+                <h2 class="menu-name">Penne Arrabbiata</h2>
+                <p class="menu-type">Pasta</p>
+                <p class="menu-desc">Acılı pomidor sousu, sarımsaq və reyhan.</p>
+                <span class="menu-price">17 ₼</span>
+            </article>
+            <article class="menu-card" data-category="pasta">
+                <h2 class="menu-name">Seafood Linguine</h2>
+                <p class="menu-type">Pasta</p>
+                <p class="menu-desc">Krevet, kalmar və midye ilə dəniz məhsullu pasta.</p>
+                <span class="menu-price">26 ₼</span>
+            </article>
+
+            <!-- Ana yeməklər -->
+            <article class="menu-card" data-category="main">
+                <h2 class="menu-name">Pollo alla Griglia</h2>
+                <p class="menu-type">Ana yemək</p>
+                <p class="menu-desc">Zeytun yağında marinad olunmuş qril toyuq filesi.</p>
+                <span class="menu-price">24 ₼</span>
+            </article>
+            <article class="menu-card" data-category="main">
+                <h2 class="menu-name">Branzino al Forno</h2>
+                <p class="menu-type">Ana yemək</p>
+                <p class="menu-desc">Sobada bişmiş dəniz levreyi, limon və otlarla.</p>
+                <span class="menu-price">32 ₼</span>
+            </article>
+            <article class="menu-card" data-category="main">
+                <h2 class="menu-name">Filetto di Manzo</h2>
+                <p class="menu-type">Ana yemək</p>
+                <p class="menu-desc">Souslu mal filesi, kartof püresi ilə birlikdə.</p>
+                <span class="menu-price">38 ₼</span>
+            </article>
+
+            <!-- Qəlyanaltılar -->
+            <article class="menu-card" data-category="starter">
+                <h2 class="menu-name">Bruschetta Trio</h2>
+                <p class="menu-type">Qəlyanaltı</p>
+                <p class="menu-desc">Pomidorlu, pestolu və zeytunlu üçlü brusketta.</p>
+                <span class="menu-price">12 ₼</span>
+            </article>
+            <article class="menu-card" data-category="starter">
+                <h2 class="menu-name">Caprese</h2>
+                <p class="menu-type">Qəlyanaltı</p>
+                <p class="menu-desc">Mozzarella, pomidor və reyhan ilə yüngül salat.</p>
+                <span class="menu-price">14 ₼</span>
+            </article>
+            <article class="menu-card" data-category="starter">
+                <h2 class="menu-name">Arancini</h2>
+                <p class="menu-type">Qəlyanaltı</p>
+                <p class="menu-desc">Pendikli və ətli xırtıldayan düyü topları.</p>
+                <span class="menu-price">16 ₼</span>
+            </article>
+
+            <!-- Alkoqolsuz içkilər -->
+            <article class="menu-card" data-category="soft">
+                <h2 class="menu-name">Ev limonadı</h2>
+                <p class="menu-type">Alkoqolsuz içki</p>
+                <p class="menu-desc">Limon, nanə və qazlı su ilə hazırlanan sərinləşdirici içki.</p>
+                <span class="menu-price">7 ₼</span>
+            </article>
+            <article class="menu-card" data-category="soft">
+                <h2 class="menu-name">İtalyan soda</h2>
+                <p class="menu-type">Alkoqolsuz içki</p>
+                <p class="menu-desc">Meyvə şərbəti ilə qazlı mineral su.</p>
+                <span class="menu-price">8 ₼</span>
+            </article>
+
+            <!-- Alkoqollu içkilər -->
+            <article class="menu-card" data-category="alcohol">
+                <h2 class="menu-name">Ev çaxırı (qırmızı)</h2>
+                <p class="menu-type">Alkoqollu içki</p>
+                <p class="menu-desc">İtalyan üzümlərindən hazırlanmış yüngül qırmızı çaxır.</p>
+                <span class="menu-price">11 ₼</span>
+            </article>
+            <article class="menu-card" data-category="alcohol">
+                <h2 class="menu-name">Prosecco</h2>
+                <p class="menu-type">Alkoqollu içki</p>
+                <p class="menu-desc">Zərif köpüklü italyan şərabı.</p>
+                <span class="menu-price">15 ₼</span>
+            </article>
+        </div>
+    </main>
+
+    <!-- Digər bloklar (placeholder) -->
+    <section id="branches"></section>
+    <section id="contact"></section>
+    <section id="location"></section>
+
+    <script src="script.js"></script>
+</body>
+</html>
